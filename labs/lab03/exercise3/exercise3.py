@@ -1,1 +1,7 @@
 # Lab 03 Exercise 3: Cinema Seat Finder
+def has_adjacent_seats(seats):
+    for i in range(1,len(seats)):
+        if seats[i]==0:
+            if seats [i-1]==0:
+                return True
+    return False
